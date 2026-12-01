@@ -31,3 +31,15 @@ section {
 h2 { color: #2d3e50; }
 
 a { color: #1a73e8; }
+body.dark {
+  background: #121212;
+  color: #eee;
+}
+
+body.dark section {
+  background: #1e1e1e;
+}
+
+body.dark h2 {
+  color: #8ab4f8;
+}
