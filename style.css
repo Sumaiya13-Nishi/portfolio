@@ -37,7 +37,7 @@ section {
 
 h2 { color: var(--brown); }
 
-a { color: #1a73e8; }
+a { color: var(--accent); }
 body.dark {
   background: #121212;
   color: #eee;
@@ -70,22 +70,21 @@ nav a:hover {
 
 nav a {
   text-decoration: none;
-  color: #2d3e50;
+  color: var(--brown);
   font-weight: bold;
 }
 
 nav a:hover {
   color:var(--accent);
 }
-:root {
-  --cream: #f3e9e1;
-  --brown: #6b4a3a;
-  --dark: #2d3e50;
-}
+
 body.dark nav {
   background: #1e1e1e;
 }
 
 body.dark nav a {
   color: #eee;
+}
+h1, h2 {
+  font-family: "Playfair Display", serif;
 }
