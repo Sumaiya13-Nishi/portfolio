@@ -43,3 +43,20 @@ body.dark section {
 body.dark h2 {
   color: #8ab4f8;
 }
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  padding: 16px;
+  background: #ffffff;
+}
+
+nav a {
+  text-decoration: none;
+  color: #2d3e50;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #1a73e8;
+}
