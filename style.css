@@ -1,7 +1,8 @@
 :root {
   --cream: #fff5ee;
   --brown: #4a3328;
-  --dark: #2d3e50;
+  --accent: #b08968;
+  --soft: #e6d5c3;
 }
 * { box-sizing: border-box; }
 
@@ -14,8 +15,8 @@ body {
 }
 
 header {
-  background: #2d3e50;
-  color: white;
+  background: var(--brown);
+  color: var(--cream);
   text-align: center;
   padding: 40px 20px;
 }
@@ -47,14 +48,24 @@ body.dark section {
 }
 
 body.dark h2 {
-  color: #8ab4f8;
+  color: #d9b99b;
 }
 nav {
   display: flex;
   justify-content: center;
   gap: 24px;
   padding: 16px;
-  background: #ffffff;
+  background: var(--soft);
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--brown);
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: var(--accent);
 }
 
 nav a {
@@ -64,10 +75,17 @@ nav a {
 }
 
 nav a:hover {
-  color: #1a73e8;
+  color:var(--accent);
 }
 :root {
   --cream: #f3e9e1;
   --brown: #6b4a3a;
   --dark: #2d3e50;
+}
+body.dark nav {
+  background: #1e1e1e;
+}
+
+body.dark nav a {
+  color: #eee;
 }
