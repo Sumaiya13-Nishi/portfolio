@@ -112,7 +112,7 @@ img {
     flex-wrap: wrap;
     gap: 12px;
   }
-  
+
   nav a {
     font-size: 0.95rem;
   }
@@ -145,4 +145,19 @@ img {
 .about-content p {
   flex: 1;
   min-width: 250px;
+}
+.tags {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tags li {
+  background: var(--soft);
+  color: var(--brown);
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 0.95rem;
 }
