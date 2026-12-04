@@ -130,3 +130,7 @@ img {
     text-align: center;
   }
 }
+.about-content p {
+  flex: 1;
+  min-width: 250px;
+}
