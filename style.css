@@ -112,6 +112,18 @@ img {
     flex-wrap: wrap;
     gap: 12px;
   }
+  
+  nav a {
+    font-size: 0.95rem;
+  }
+
+  nav a {
+    font-size: 0.95rem;
+  }
+
+  header {
+    padding: 28px 16px;
+  }
 
   header {
     padding: 28px 16px;
