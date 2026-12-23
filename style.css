@@ -161,3 +161,20 @@ img {
   border-radius: 999px;
   font-size: 0.95rem;
 }
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.project {
+  border: 1px solid var(--soft);
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.project h3 { margin-top: 0; }
+
+.tech { font-size: 0.9rem; opacity: 0.75; }
+
+body.dark .project { border-color: #444; }
