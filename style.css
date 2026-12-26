@@ -139,7 +139,7 @@ img {
 
   .about-content {
     flex-direction: column;
-    text-align: center;
+    text-align: left;
   }
 }
 .about-content p {
